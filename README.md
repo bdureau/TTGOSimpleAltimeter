@@ -1,5 +1,5 @@
 # TTGOSimpleAltimeter
-Simple altimeter that will do what a Joly logic or Estes altimeter does
+Simple altimeter that will do what a Jolly Logic or Estes altimeter does
 using the [LILYGO T-QT Pro](https://www.lilygo.cc/products/t-qt-pro?srsltid=AfmBOopF1SZ4JgGggyEN98mcQudv0hQCX8_p8glDDWhrxQgzO5AKA-nX) board
 
 The altimeter looks like the following
@@ -11,10 +11,12 @@ The altimeter looks like the following
 You will need to download the Arduino ide from the [Arduino web site](https://www.arduino.cc/). 
 Make sure that you install ESP32 support
 The project depend on the following libraries
-  - TFT
   - TFT_eSPI
   - Button2
-  - uiwidgets
+  - TFT_eWidget
+  - Pangodream_18650_CL (battery level)
+
+The library for the BMP085/BMP180 pressure sensor is included with the code
   
 Compile with the following options:
 
